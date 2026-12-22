@@ -21,5 +21,5 @@ Deine Lounge fehlt noch? gerne als Issue oder Pull Request im GitHub eintragen, 
 | [Leipzig](/leipzig.jpeg)                       | 07-16    | 08-18  | 08-18  | 07-16    | 10-20    |
 | [Mannheim](/sources2026/mannheim.jpg)          | 07-16    | 08-18  | 08-18  | 07-16    | 10-21    |
 | München                                        |          |        |        |          |          |
-| Nürnberg                                       |          |        |        |          |          |
+| [Nürnberg](/sources2026/nn.jpeg)               | 06:30-16 | 08-18  | 08-18  | 06:30-16 | 10-20    |
 | [Stuttgart](/sources2026/ts.jpeg)              | 06-16    | 08-18  | 08-18  | 06-16    | 10-20    |
